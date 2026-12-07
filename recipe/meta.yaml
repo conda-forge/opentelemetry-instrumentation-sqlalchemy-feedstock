@@ -1,5 +1,5 @@
 {% set name = "opentelemetry-instrumentation-sqlalchemy" %}
-{% set version = "0.66b3" %}
+{% set version = "0.67b1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/opentelemetry_instrumentation_sqlalchemy-{{ version }}.tar.gz
-  sha256: f4a19f52f169640bfe3705cb6bd84e9b4184e1df3da152334df377c87da59bf9
+  sha256: c751c5a5e7f52cecbf587867cd884bc0a7182879366a7f38ef291b87cf47e8ac
 
 build:
   noarch: python
@@ -22,8 +22,8 @@ requirements:
   run:
     - python >={{ python_min }}
     - opentelemetry-api ~=1.12
-    - opentelemetry-instrumentation ==0.66b3
-    - opentelemetry-semantic-conventions ==0.66b3
+    - opentelemetry-instrumentation ==0.67b1
+    - opentelemetry-semantic-conventions ==0.67b1
     - packaging >=21.0
     - wrapt >=1.11.2
     # - sqlalchemy 
@@ -91,6 +91,7 @@ requirements:
     # - sqlalchemy <2.1.0,>=1.0.0
     # - sqlalchemy <2.1.0,>=1.0.0
     # - sqlalchemy <2.1.0,>=1.0.0
+    # - sqlalchemy <2.2.0,>=1.4.3
 
 test:
   imports:
